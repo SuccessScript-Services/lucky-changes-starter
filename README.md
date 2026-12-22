@@ -17,6 +17,8 @@ than the quick tests promised.
   - `Keep or reject` > `Save decisions`: adds the decision and writes `final output 2.csv`. It uses the
     current rule until the data has a column called `expected_gain`. Then it keeps the 50 highest
     in each round.
+  - Ties at the 50th place: `Top 50 report` averages over the tied changes, `Keep or reject` keeps
+    the ones with the lowest change number. The averages of the two can differ a little.
   - `Saved CSV` > `Saved CSV rows`: reads that file back. It shows "File not found" until the
     file has been saved once.
 - `data/changes.csv`: 3,000 changes, 500 in each of 6 rounds.
