@@ -14,15 +14,15 @@ than the quick tests promised.
   - `Top 50 report` > `Report`: takes the 50 changes with the highest score in each round and shows
     the score (promised) next to the re-test gain (retested). Every numeric column that reaches the
     block counts as a rule, except `tasks`, `retest_gain` and columns starting with `try_`.
-  - `Keep or reject` > `Save decisions`: adds the decision and writes `final output 2.csv`. It uses the
-    current rule until the data has a column called `expected_gain`. Then it keeps the 50 highest
-    in each round.
+  - `Keep or reject` > `Save decisions`: adds the decision and writes `final output 2.csv`. The line
+    `RULE = "quick_gain"` at the top of the script sets the column the decision is based on.
+    `quick_gain` is the current rule. With any other column the 50 highest in each round are kept.
   - Ties at the 50th place: `Top 50 report` averages over the tied changes, `Keep or reject` keeps
     the ones with the lowest change number. The averages of the two can differ a little.
   - `Saved CSV` > `Saved CSV rows`: reads that file back. It shows "File not found" until the
     file has been saved once.
 - `data/changes.csv`: 3,000 changes, 500 in each of 6 rounds.
-- `top50_report.py`, `keep_or_reject.py`: the code inside the two script blocks, for reading.
+- `top50_report.py`, `keep_or_reject.py`: the code inside the two script blocks as handed over, for reading.
 - `scripts/make_deliverables.sh`: packs the starting files, the finished workflow and the CSV.
 
 ## Columns
