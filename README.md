@@ -11,6 +11,7 @@ than the quick tests promised.
   - `Change log`: loads `data/changes.csv`.
   - `Kept changes`: the current rule, quick gain greater than 0.
   - `Promised by round` > `Promised table`: average quick gain of the kept changes.
+  - `Round 5`, `Round 6`: the two newest rounds on their own, for comparing rules in the report.
   - `Top 50 report` > `Report`: takes the 50 changes with the highest score in each round and shows
     the score (promised) next to the re-test gain (retested). Every numeric column that reaches the
     block counts as a rule, except `tasks`, `retest_gain` and columns starting with `try_`.
